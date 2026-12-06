@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: 0.6.5
+  version: "0.6.6"
 
 package:
   name: markdown-to-confluence
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/m/markdown-to-confluence/markdown_to_confluence-${{ version }}.tar.gz
-  sha256: 853b1ee42812edcf4b3f4f2a8f7b1d900edc09809659b8ec83030e708db50f77
+  sha256: ab8e791be7b6c674d711b8cf49d543480d3a57938509543332409010b39fba53
 
 build:
   number: 0
