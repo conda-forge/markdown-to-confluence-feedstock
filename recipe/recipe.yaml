@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.6.6"
+  version: "0.6.7"
 
 package:
   name: markdown-to-confluence
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/m/markdown-to-confluence/markdown_to_confluence-${{ version }}.tar.gz
-  sha256: ab8e791be7b6c674d711b8cf49d543480d3a57938509543332409010b39fba53
+  sha256: eaa70763f0c4b3a8d3fcc421f616a3e4a70bf83dc9de68aa7059362488f2a97a
 
 build:
   number: 0
@@ -28,14 +28,12 @@ requirements:
   run:
     - python >=${{ python_min }},<4
     - cattrs >=26.2
-    - lxml >=6.1
+    - lxml >=6.2
     - markdown >=3.10
-    - orjson >=3.13
-    - pymdown-extensions >=12.2
+    - pymdown-extensions >=12.3
     - pyyaml >=6.0
     - requests >=2.34
     - truststore >=0.10
-    - typing_extensions >=4.16
     - pathspec >=1.1
   run_constraints:
     - matplotlib >=3.10
